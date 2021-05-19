@@ -1,1 +1,1 @@
-This is the Wiki page dedicated to Black Friday
+This is the Wiki page dedicated to [Black Friday](https://blackfridaybrand.com/pages/all-brands)
