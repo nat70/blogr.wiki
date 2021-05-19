@@ -1,1 +1,1 @@
-Custom footer
+This is the Wiki page dedicated to Black Friday
